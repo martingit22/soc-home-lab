@@ -1,0 +1,25 @@
+TimeGenerated,EventID,Computer,AccountName,IpAddress,Message,Status
+2026-12-04 09:15:22,4624,DC01,alice,10.0.0.15,Successful logon,Success
+2026-12-04 09:16:01,4624,DC01,bob,10.0.0.22,Successful logon,Success
+2026-12-04 10:02:11,4624,DC01,alice,10.0.0.15,Successful logon,Success
+2026-12-04 14:30:00,4624,WS01,charlie,10.0.0.45,Successful logon,Success
+2026-12-04 22:15:33,4624,DC01,alice,203.0.113.88,Successful logon from external IP,Success
+2026-12-05 02:11:05,4624,DC01,svc_backup,10.0.0.50,Successful logon,Success
+2026-12-05 08:01:00,4625,DC01,admin,203.0.113.50,Failed logon attempt,Failure
+2026-12-05 08:01:15,4625,DC01,admin,203.0.113.50,Failed logon attempt,Failure
+2026-12-05 08:01:30,4625,DC01,admin,203.0.113.50,Failed logon attempt,Failure
+2026-12-05 08:01:45,4625,DC01,admin,203.0.113.50,Failed logon attempt,Failure
+2026-12-05 08:02:00,4625,DC01,admin,203.0.113.50,Failed logon attempt,Failure
+2026-12-05 08:02:20,4625,DC01,admin,203.0.113.50,Failed logon attempt,Failure
+2026-12-05 08:03:00,4624,DC01,admin,203.0.113.50,Successful logon after failures,Success
+2026-12-05 08:10:01,4625,DC01,alice,198.51.100.10,Failed logon attempt,Failure
+2026-12-05 08:10:05,4625,DC01,bob,198.51.100.10,Failed logon attempt,Failure
+2026-12-05 08:10:09,4625,DC01,charlie,198.51.100.10,Failed logon attempt,Failure
+2026-12-05 08:10:12,4625,DC01,dave,198.51.100.10,Failed logon attempt,Failure
+2026-12-05 08:10:18,4625,DC01,eve,198.51.100.10,Failed logon attempt,Failure
+2026-12-05 08:10:22,4625,DC01,admin,198.51.100.10,Failed logon attempt,Failure
+2026-12-05 09:00:00,4720,DC01,svc_temp,,New user account created,Success
+2026-12-05 09:05:00,4732,DC01,svc_temp,,User added to Domain Admins,Success
+2026-12-05 11:20:00,4624,WS02,bob,10.0.0.22,Successful logon,Success
+2026-12-05 14:00:00,4724,DC01,charlie,,Password reset for charlie,Success
+2026-12-05 16:45:00,4624,DC01,alice,10.0.0.15,Successful logon,Success

@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+data/*.db
+data/test_*.db
+.streamlit/
+.DS_Store
+.idea/
+.vscode/
+# Runtime logs only — keep sample_logs
+*.log
+!data/sample_logs/
+!data/sample_logs/**
